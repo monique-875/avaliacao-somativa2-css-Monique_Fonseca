@@ -67,6 +67,8 @@ ul { list-style: none; }
     border-radius: 12x;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     margin: 0 auto; 
+    display: grid;
+    gap: 20px;
     
 
 }
