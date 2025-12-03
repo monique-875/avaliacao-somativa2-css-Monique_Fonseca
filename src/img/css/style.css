@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+    min-height: 100vh;
+    grid-template-columns: 220px 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "cabecalho cabecalho cabecalho"
+        "lateral   principal principal"
+        "rodape    rodape    rodape";
+    gap: 20px; 
+}
+
+
+a {
+     text-decoration: none;
+     
+    
+    }
+ul { list-style: none; }
+
+
+
+.header {
+    grid-area: cabecalho;
+    background-color: #0a2342; 
+    color: white;
+    padding: 15px 30px;
+
+   
+}
+
+.hero {
+    grid-area: right;
+    background-color: #fff;
+    padding: 30px;
+    width: 100%;
+}
+
+.footer {
+ background-color: #0a2342;
+  color: white;
+  padding: 20px;
+}
+
+.logo { 
+     color: #2caeba; 
+     }
+
+.menu {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center; }
+.card {
+
+    padding: 20px;
+    position: relative;
+    width: 100%;
+    background-color: white;
+    border-radius: 12x;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 0 auto; 
+    
+
+}
+h1{
+    color:#0a2342;
+
+}
+h3{
+    color:#121212;
+   
+}
+
+p{
+    color:#070707;
+}
+nav ul {
+  margin: 0;
+  padding: 0;
+  
+}
+nav li {
+  display: inline-block;
+
+}
+
+nav li a {
+  display: block; 
+  color: white;
+  text-decoration: none;
+  padding: 1rem;
+ 
+}
+
+
+
+
+
